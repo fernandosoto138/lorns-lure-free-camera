@@ -1,6 +1,9 @@
 # Lorn’s Lure free camera for Linux
 
 Fly the gameplay camera through level geometry in the native Linux Steam build of *Lorn’s Lure*. The player stays where you activated free camera. Toggle it off in open space to teleport the player and resume playing with the same eye position you reached in free camera.
+## AI disclosure
+
+All code and documentation for this mod were created with Astra 6.2 Medium.
 
 ## Install and undo
 
@@ -43,3 +46,4 @@ The installer checks the original DLL’s SHA-256 and creates a sibling backup n
 ## Platform support
 
 The installer targets the native Linux build distributed through Steam. Windows support is pending.
+
